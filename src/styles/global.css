@@ -1454,20 +1454,6 @@ h1 {
 }
 
 /* Terminal interactiva */
-.seccion-terminal {
-    position: relative;
-    z-index: 10;
-    width: min(100% - 2rem, 820px);
-    margin: 0 auto;
-    padding: 4rem 0;
-}
-
-.intro-terminal {
-    color: #94a3b8;
-    text-align: center;
-    margin-bottom: 1.25rem;
-}
-
 .titulo-terminal-ventana {
     width: 100%;
     text-align: center;
@@ -1482,7 +1468,8 @@ h1 {
 }
 
 .cuerpo-terminal {
-    height: 320px;
+    flex: 1;
+    min-height: 0;
     overflow-y: auto;
     padding: 1rem 1.25rem;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -1553,8 +1540,9 @@ h1 {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.6rem;
-    margin-top: 1.25rem;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .atajos-terminal button {
@@ -1587,32 +1575,107 @@ h1 {
     }
 }
 
-/* Dato destacado en las tarjetas de proyectos */
-.contenido-card .metrica-destacada {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    flex-grow: 0;
-    margin: 1rem 0 0.35rem;
-    padding: 0.8rem 1rem;
-    border-radius: 10px;
-    background: rgba(52, 211, 153, 0.06);
-    border: 1px solid rgba(52, 211, 153, 0.2);
-    color: #cbd5e1;
-    font-size: 0.9rem;
-}
-
-.metrica-destacada strong {
-    font-family: var(--fuente-titulos);
-    font-size: 1.6rem;
-    font-weight: 700;
+/* Botón fijo que abre la terminal */
+.lanzador-terminal {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 110;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0.6rem 1.1rem 0.6rem 0.8rem;
+    border-radius: 14px;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    background: #020617;
     color: #34d399;
-    line-height: 1;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    transition: border-color 0.3s ease, transform 0.3s ease;
 }
 
-.contenido-card .fuente-metricas {
-    flex-grow: 0;
-    font-size: 0.7rem;
-    color: #64748b;
-    margin-bottom: 0.5rem;
+.lanzador-terminal svg {
+    width: 26px;
+    height: 26px;
+}
+
+.lanzador-terminal:hover,
+.lanzador-terminal:focus-visible,
+.lanzador-terminal[aria-expanded="true"] {
+    border-color: #34d399;
+    transform: translateY(-2px);
+}
+
+/* Panel lateral con la terminal */
+.panel-terminal {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 5.5rem;
+    z-index: 110;
+    width: min(460px, calc(100vw - 3rem));
+    height: min(540px, calc(100vh - 8rem));
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.panel-terminal.abierto {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.panel-terminal .terminal-interactiva {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.cerrar-terminal {
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #94a3b8;
+    cursor: pointer;
+}
+
+.cerrar-terminal:hover,
+.cerrar-terminal:focus-visible {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f8fafc;
+}
+
+@media (max-width: 600px) {
+    .lanzador-terminal {
+        right: 1rem;
+        bottom: 1rem;
+        padding: 0.6rem;
+    }
+
+    .texto-lanzador {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+    }
+
+    .panel-terminal {
+        right: 1rem;
+        left: 1rem;
+        bottom: 4.75rem;
+        width: auto;
+        height: min(70vh, calc(100vh - 7rem));
+    }
 }

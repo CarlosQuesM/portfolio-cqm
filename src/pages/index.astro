@@ -63,33 +63,6 @@ import iudi from "../assets/iudi.png";
 
 </main>
 
-	<!-- TERMINAL INTERACTIVA -->
-	<section id="terminal" class="seccion-terminal revelar" aria-labelledby="titulo-terminal">
-		<h2 id="titulo-terminal" class="sr-only">Explora el portfolio desde la terminal</h2>
-		<p class="intro-terminal">¿Prefieres la terminal? Escribe un comando o pulsa uno de los botones.</p>
-		<div class="tarjeta-terminal borde-verde terminal-interactiva">
-			<div class="cabecera-terminal">
-				<div class="botones-mac"><span></span><span></span><span></span></div>
-				<p class="titulo-terminal-ventana">carlos@carlosqm.dev: ~</p>
-			</div>
-			<div class="cuerpo-terminal" id="cuerpo-terminal">
-				<div class="salida-terminal" id="salida-terminal" role="log" aria-live="polite"></div>
-				<form class="linea-terminal" id="formulario-terminal" autocomplete="off">
-					<label for="entrada-terminal" class="prompt-terminal"><span class="sr-only">Comando</span><span aria-hidden="true">carlos@portfolio:~$</span></label>
-					<input id="entrada-terminal" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="send" placeholder="escribe help" />
-				</form>
-			</div>
-		</div>
-		<div class="atajos-terminal" aria-label="Comandos rápidos">
-			<button type="button" data-comando="help">help</button>
-			<button type="button" data-comando="sobremi">sobremi</button>
-			<button type="button" data-comando="proyectos">proyectos</button>
-			<button type="button" data-comando="habilidades">habilidades</button>
-			<button type="button" data-comando="contacto">contacto</button>
-			<button type="button" data-comando="cv">cv</button>
-		</div>
-	</section>
-
 	<!-- SECCIÓN SOBRE MÍ  -->
 	<section id="sobre-mi" class="seccion-sobre-mi revelar">
 		<h2 class="titulo-sobre-mi">Sobre mí</h2>
@@ -397,9 +370,7 @@ Las funcionalidades que más disfruté desarrollando fueron el feed social con l
 				
 				<div class="contenido-card">
 					<h3>Academia Criminalística</h3>
-					<p>Plataforma oficial enfocada en la captación de alumnado. Diseño de una arquitectura técnica orientada a <strong>automatizar la gestión de solicitudes</strong> y despliegue de estrategias de <strong>posicionamiento SEO y GEO local</strong> para maximizar la visibilidad orgánica por zonas clave.</p>
-					<p class="metrica-destacada"><strong>23.000+</strong> visitas al mes desde Google</p>
-					<p class="fuente-metricas">Estimación de Semrush · diciembre 2026</p>
+					<p>Plataforma oficial enfocada en la captación de alumnado, que hoy recibe <strong>más de 23.000 visitas al mes desde Google</strong>. Diseño de una arquitectura técnica orientada a <strong>automatizar la gestión de solicitudes</strong> y despliegue de estrategias de <strong>posicionamiento SEO y GEO local</strong> para maximizar la visibilidad orgánica por zonas clave.</p>
 					<div class="enlaces-proyecto">
 						<a href="https://academiacriminalistica.com/" target="_blank" class="btn-proyecto primario">
 							<svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  fill="currentColor" viewBox="0 0 24 24" >
@@ -441,9 +412,7 @@ Las funcionalidades que más disfruté desarrollando fueron el feed social con l
 					</div>
 				<div class="contenido-card">
 					<h3>IUDI</h3>
-					<p>Encargado del posicionamiento orgánico: diseño y aplicación de estrategias de <strong>SEO-GEO</strong> para atraer <strong>tráfico</strong>, y desarrollo de un backend que <strong>automatiza</strong> los procesos administrativos diarios.</p>					
-					<p class="metrica-destacada"><strong>13.000+</strong> visitas al mes desde Google</p>
-					<p class="fuente-metricas">Estimación de Semrush · diciembre 2026</p>
+					<p>Encargado del posicionamiento orgánico: diseño y aplicación de estrategias de <strong>SEO-GEO</strong> que hoy atraen <strong>más de 13.000 visitas al mes desde Google</strong>, y desarrollo de un backend que <strong>automatiza</strong> los procesos administrativos diarios.</p>					
 					<div class="enlaces-proyecto">
 						<a href="https://institutoiudi.com/" target="_blank" class="btn-proyecto primario">
 							<svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  fill="currentColor" viewBox="0 0 24 24" >
@@ -592,6 +561,40 @@ Las funcionalidades que más disfruté desarrollando fueron el feed social con l
 	<footer class="pie-pagina">
 		<p>© 2026 Carlos Quesada. Algún que otro derecho <span class="texto-verde">reservado</span>.</p>
 	</footer>
+
+	<!-- TERMINAL INTERACTIVA (panel lateral) -->
+	<button type="button" class="lanzador-terminal" id="lanzador-terminal" aria-expanded="false" aria-controls="panel-terminal">
+		<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 22 L28 32 L16 42" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="32" y="38" width="17" height="6" rx="2" fill="#ffffff"/></svg>
+		<span class="texto-lanzador">Terminal</span>
+	</button>
+
+	<section class="panel-terminal" id="panel-terminal" role="dialog" aria-labelledby="titulo-terminal" hidden>
+		<h2 id="titulo-terminal" class="sr-only">Terminal interactiva del portfolio</h2>
+		<div class="tarjeta-terminal borde-verde terminal-interactiva">
+			<div class="cabecera-terminal">
+				<div class="botones-mac"><span></span><span></span><span></span></div>
+				<p class="titulo-terminal-ventana">carlos@carlosqm.dev: ~</p>
+				<button type="button" class="cerrar-terminal" id="cerrar-terminal" aria-label="Cerrar terminal">
+					<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+				</button>
+			</div>
+			<div class="cuerpo-terminal" id="cuerpo-terminal">
+				<div class="salida-terminal" id="salida-terminal" role="log" aria-live="polite"></div>
+				<form class="linea-terminal" id="formulario-terminal" autocomplete="off">
+					<label for="entrada-terminal" class="prompt-terminal"><span class="sr-only">Comando</span><span aria-hidden="true">carlos@portfolio:~$</span></label>
+					<input id="entrada-terminal" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="send" placeholder="escribe help" />
+				</form>
+			</div>
+			<div class="atajos-terminal" aria-label="Comandos rápidos">
+				<button type="button" data-comando="help">help</button>
+				<button type="button" data-comando="sobremi">sobremi</button>
+				<button type="button" data-comando="proyectos">proyectos</button>
+				<button type="button" data-comando="habilidades">habilidades</button>
+				<button type="button" data-comando="contacto">contacto</button>
+				<button type="button" data-comando="cv">cv</button>
+			</div>
+		</div>
+	</section>
 
 </Layout>
 
@@ -857,4 +860,38 @@ Las funcionalidades que más disfruté desarrollando fueron el feed social con l
 			boton.addEventListener('click', () => ejecutarComando(boton.dataset.comando ?? ''));
 		});
 	}
+
+	//  ABRIR Y CERRAR EL PANEL DE LA TERMINAL
+	const lanzador = document.getElementById('lanzador-terminal');
+	const panel = document.getElementById('panel-terminal');
+	const botonCerrar = document.getElementById('cerrar-terminal');
+
+	function abrirTerminal() {
+		if (!panel || !lanzador) return;
+		panel.hidden = false;
+		requestAnimationFrame(() => panel.classList.add('abierto'));
+		lanzador.setAttribute('aria-expanded', 'true');
+		lanzador.setAttribute('aria-label', 'Cerrar terminal');
+		entrada?.focus({ preventScroll: true });
+	}
+
+	function cerrarTerminal(devolverFoco = true) {
+		if (!panel || !lanzador || panel.hidden) return;
+		panel.classList.remove('abierto');
+		lanzador.setAttribute('aria-expanded', 'false');
+		lanzador.removeAttribute('aria-label');
+		setTimeout(() => { panel.hidden = true; }, 200);
+		if (devolverFoco) lanzador.focus({ preventScroll: true });
+	}
+
+	lanzador?.addEventListener('click', () => (panel?.hidden ? abrirTerminal() : cerrarTerminal()));
+	botonCerrar?.addEventListener('click', () => cerrarTerminal());
+	document.addEventListener('keydown', (evento) => {
+		if (evento.key === 'Escape') cerrarTerminal();
+	});
+	// Un enlace a una sección de la página cierra el panel para que se vea el destino
+	salida?.addEventListener('click', (evento) => {
+		const enlace = (evento.target as HTMLElement).closest('a');
+		if (enlace && enlace.getAttribute('href')?.startsWith('#')) cerrarTerminal(false);
+	});
 </script>
