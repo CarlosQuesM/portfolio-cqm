@@ -17,7 +17,7 @@ interface Props {
 
 const {
 	title,
-	description = 'Carlos Quesada Mesonero, desarrollador web frontend. Proyectos, experiencia y contacto.',
+	description = 'Carlos Quesada Mesonero, desarrollador web frontend en Sevilla. Proyectos, experiencia y contacto.',
 	image = '/og-image.png',
 	noindex = false,
 } = Astro.props;
@@ -31,7 +31,36 @@ const personaJsonLd = {
 	'@type': 'Person',
 	name: 'Carlos Quesada Mesonero',
 	url: site.href,
-	jobTitle: 'Desarrollador Web',
+	jobTitle: 'Desarrollador Web Frontend',
+	address: {
+		'@type': 'PostalAddress',
+		addressLocality: 'Sevilla',
+		addressRegion: 'Andalucía',
+		addressCountry: 'ES',
+	},
+	worksFor: {
+		'@type': 'Organization',
+		name: 'ACEO Internacional Business',
+	},
+	alumniOf: {
+		'@type': 'EducationalOrganization',
+		name: 'La Salle FP Online',
+	},
+	knowsAbout: [
+		'Desarrollo web',
+		'Frontend',
+		'HTML',
+		'CSS',
+		'JavaScript',
+		'TypeScript',
+		'Angular',
+		'Astro',
+		'Laravel',
+		'PHP',
+		'WordPress',
+		'SEO técnico',
+		'SEO local',
+	],
 	sameAs: [
 		'https://github.com/CarlosQuesM',
 		'https://www.linkedin.com/in/carlosquesadames/',

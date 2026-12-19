@@ -1391,23 +1391,6 @@ h1 {
     text-underline-offset: 3px;
 }
 
-/* Enlace discreto a la política de privacidad en el pie */
-.enlace-legal {
-    display: inline-block;
-    margin-top: 0.5rem;
-    padding: 0.5rem;
-    font-size: 0.75rem;
-    color: #475569;
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-.enlace-legal:hover,
-.enlace-legal:focus-visible {
-    color: #94a3b8;
-    text-decoration: underline;
-}
-
 /* Página de política de privacidad */
 .pagina-legal {
     position: relative;
