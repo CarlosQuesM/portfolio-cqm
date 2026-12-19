@@ -11,7 +11,10 @@ import iudi from "../assets/iudi.png";
 import translate from "../assets/translate.png";
 ---
 
-<Layout title="Carlos Quesada | Desarrollador Web">
+<Layout
+	title="Carlos Quesada | Desarrollador Web"
+	description="Portfolio de Carlos Quesada Mesonero, desarrollador web frontend: proyectos con Angular, Laravel, Astro y WordPress, SEO técnico y GEO."
+>
 	<main class="contenedor-central">
 	
 	<div class="hero-asimetrico">
@@ -29,7 +32,8 @@ import translate from "../assets/translate.png";
 		<!-- Columna Derecha -->
 		<div class="columna-info">
 			
-			<div class="texto-maquina">
+			<p class="sr-only">Desarrollador web frontend</p>
+			<div class="texto-maquina" aria-hidden="true">
 				<span id="texto-animado"></span><span class="cursor"></span>
 			</div>
 
@@ -64,7 +68,7 @@ import translate from "../assets/translate.png";
 
 	<!-- SECCIÓN SOBRE MÍ  -->
 	<section id="sobre-mi" class="seccion-sobre-mi revelar">
-		<h1 class="titulo-sobre-mi">Sobre mí</h1>
+		<h2 class="titulo-sobre-mi">Sobre mí</h2>
 		
 		<div class="grid-sobre-mi">
 			
@@ -84,13 +88,10 @@ import translate from "../assets/translate.png";
 			<!-- Imágen der -->
 				<div class="contenedor-avatar">
 
-					<Image src={avatarfoto} alt="Sobremi." class="foto-avatar" />
+					<Image src={avatarfoto} alt="Foto de Carlos Quesada" class="foto-avatar" width={320} densities={[1, 2]} />
 
-					<!-- <img src="/src/assets/avatarfoto.jpg" alt="Me" class="foto-avatar" /> -->
 				</div>
 			</div>
- 
-		</div>
 	</section>
 
 	<!--  Habilidades -->
@@ -244,7 +245,7 @@ import translate from "../assets/translate.png";
 					</div>
 					<div class="tecnologia">
 						<svg version="1.1" id="google_analytics__Layer_1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 2195.9 2430.9" xml:space="preserve"><g><path d="M2195.9,2126.7c0.9,166.9-133.7,302.8-300.5,303.7c-12.4,0.1-24.9-0.6-37.2-2.1 c-154.8-22.9-268.2-157.6-264.4-314V316.1c-3.7-156.6,110-291.3,264.9-314c165.7-19.4,315.8,99.2,335.2,264.9 c1.4,12.2,2.1,24.4,2,36.7L2195.9,2126.7z"/><path d="M301.1,1828.7c166.3,0,301.1,134.8,301.1,301.1c0,166.3-134.8,301.1-301.1,301.1 C134.8,2430.9,0,2296.1,0,2129.8C0,1963.5,134.8,1828.7,301.1,1828.7z M1093.3,916.2c-167.1,9.2-296.7,149.3-292.8,316.6v808.7 c0,219.5,96.6,352.7,238.1,381.1c163.3,33.1,322.4-72.4,355.5-235.7c4.1-20,6.1-40.3,6-60.7v-907.4 c0.3-166.9-134.7-302.4-301.6-302.7C1096.8,916.1,1095,916.1,1093.3,916.2z"/></g></svg>
-						<span>Google Analitics</span>
+						<span>Google Analytics</span>
 					</div>
 					<div class="tecnologia">
 						<svg xml:space="preserve" viewBox="0 0 304 182"><path fill="#ffffff" d="m86 66 2 9c0 3 1 5 3 8v2l-1 3-7 4-2 1-3-1-4-5-3-6c-8 9-18 14-29 14-9 0-16-3-20-8-5-4-8-11-8-19s3-15 9-20c6-6 14-8 25-8a79 79 0 0 1 22 3v-7c0-8-2-13-5-16-3-4-8-5-16-5l-11 1a80 80 0 0 0-14 5h-2c-1 0-2-1-2-3v-5l1-3c0-1 1-2 3-2l12-5 16-2c12 0 20 3 26 8 5 6 8 14 8 25v32zM46 82l10-2c4-1 7-4 10-7l3-6 1-9v-4a84 84 0 0 0-19-2c-6 0-11 1-15 4-3 2-4 6-4 11s1 8 3 11c3 2 6 4 11 4zm80 10-4-1-2-3-23-78-1-4 2-2h10l4 1 2 4 17 66 15-66 2-4 4-1h8l4 1 2 4 16 67 17-67 2-4 4-1h9c2 0 3 1 3 2v2l-1 2-24 78-2 4-4 1h-9l-4-1-1-4-16-65-15 64-2 4-4 1h-9zm129 3a66 66 0 0 1-27-6l-3-3-1-2v-5c0-2 1-3 2-3h2l3 1a54 54 0 0 0 23 5c6 0 11-2 14-4 4-2 5-5 5-9l-2-7-10-5-15-5c-7-2-13-6-16-10a24 24 0 0 1 5-34l10-5a44 44 0 0 1 20-2 110 110 0 0 1 12 3l4 2 3 2 1 4v4c0 3-1 4-2 4l-4-2c-6-2-12-3-19-3-6 0-11 0-14 2s-4 5-4 9c0 3 1 5 3 7s5 4 11 6l14 4c7 3 12 6 15 10s5 9 5 14l-3 12-7 8c-3 3-7 5-11 6l-14 2z"/><path d="M274 144A220 220 0 0 1 4 124c-4-3-1-6 2-4a300 300 0 0 0 263 16c5-2 10 4 5 8z" fill="#f90"/><path d="M287 128c-4-5-28-3-38-1-4 0-4-3-1-5 19-13 50-9 53-5 4 5-1 36-18 51-3 2-6 1-5-2 5-10 13-33 9-38z" fill="#f90"/></svg>
@@ -268,12 +269,13 @@ import translate from "../assets/translate.png";
 
 			<div class="proyecto-card">
 				<div class="imagen-contenedor">
-					<Image src={rmTracker} alt="RM Tracker" />
+					<Image src={rmTracker} alt="RM Tracker" width={640} densities={[1, 2]} />
 				</div>
 				
 				<div class="contenido-card">
 					<h3>RM Tracker</h3>
 					<p>Es una solución a medida desarrollada para optimizar la programación en los entrenamientos de fuerza. Nace de la necesidad personal de calcular rápidamente las cargas de trabajo sin tener que pelear con celdas diminutas en el móvil entre series.</p>
+					<p class="nota-proyecto">Alojado en un servidor gratuito: la primera visita puede tardar unos 30 segundos en cargar.</p>
 					<div class="enlaces-proyecto">
 						<a href="https://rm-tracker-n84l.onrender.com/" target="_blank" class="btn-proyecto primario">
 							<svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  fill="currentColor" viewBox="0 0 24 24" >
@@ -308,7 +310,7 @@ import translate from "../assets/translate.png";
 
 			<div class="proyecto-card">
 				<div class="imagen-contenedor">
-					<Image src={salle} alt="Salle-Gym" />
+					<Image src={salle} alt="Salle-Gym" width={640} densities={[1, 2]} />
 				</div>
 				
 				<div class="contenido-card">
@@ -317,15 +319,15 @@ import translate from "../assets/translate.png";
 					<p class="texto-recortado">
 						SALLE-GYM es el proyecto que desarrollé como TFG junto a mi equipo. La idea era construir una plataforma real de gestión de gimnasio, con todo lo que eso implica: tipos de usuarios, reservas, contenido social y administración.<br>
 
-Me encargué del frontend completo. Lo construí con Angular 17+, componentes standalone y TypeScript + CSS Para la autenticación usé JWT, con un interceptor que añade el token automáticamente en cada petición al backend.<br>
+Me encargué del frontend completo. Lo construí con Angular 17+, componentes standalone y TypeScript + CSS. Para la autenticación usé JWT, con un interceptor que añade el token automáticamente en cada petición al backend.<br>
 
-Implementamos tres roles — Member, Coach y Admin ,cada uno con su propio panel y permisos controlados por guards.<br>
+Implementamos tres roles — Member, Coach y Admin, cada uno con su propio panel y permisos controlados por guards.<br>
 
-Las funcionalidades que más me gustaron desarrollar fueron el feed social con likes y comentarios, el sistema de puntos y ranking.</p>
-					<button class="btn-leer-mas">Leer más...</button>
+Las funcionalidades que más disfruté desarrollando fueron el feed social con likes y comentarios, el sistema de puntos y ranking.</p>
+					<button type="button" class="btn-leer-mas" aria-expanded="false">Leer más...</button>
 					</div>
 					<div class="enlaces-proyecto">
-						<a href="https://github.com/CarlosQuesM/salle-gym.git" target="_blank" class="btn-proyecto fantasma">
+						<a href="https://github.com/CarlosQuesM/salle-gym" target="_blank" class="btn-proyecto fantasma">
 							<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
 							Código
 						</a>
@@ -344,7 +346,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 						</span>
 						
 						<span class="capsula">
-						<svg fill="none" viewBox="0 0 242 256"><g clip-path="url(#angular__a)"><mask id="angular__b" width="242" height="256" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance"><path fill="#fff" d="M0 0h242v256H0V0Z"/></mask><g mask="url(#angular__b)"><path fill="url(#angular__c)" d="m241 43-9 136L149 0l92 43Zm-58 176-62 36-63-36 12-31h101l12 31ZM121 68l32 80H88l33-80ZM9 179 0 43 92 0 9 179Z"/><path fill="url(#angular__d)" d="m241 43-9 136L149 0l92 43Zm-58 176-62 36-63-36 12-31h101l12 31ZM121 68l32 80H88l33-80ZM9 179 0 43 92 0 9 179Z"/></g></g><defs><linearGradient id="angular__c" x1="53.2" x2="245" y1="231.9" y2="140.7" gradientUnits="userSpaceOnUse"><stop stop-color="#E40035"/><stop offset=".2" stop-color="#F60A48"/><stop offset=".4" stop-color="#F20755"/><stop offset=".5" stop-color="#DC087D"/><stop offset=".7" stop-color="#9717E7"/><stop offset="1" stop-color="#6C00F5"/></linearGradient><linearGradient id="angular__d" x1="44.5" x2="170" y1="30.7" y2="174" gradientUnits="userSpaceOnUse"><stop stop-color="#FF31D9"/><stop offset="1" stop-color="#FF5BE1" stop-opacity="0"/></linearGradient><clipPath id="angular__a"><path fill="#fff" d="M0 0h242v256H0z"/></clipPath></defs></svg>
+						<svg fill="none" viewBox="0 0 242 256"><g clip-path="url(#angular2__a)"><mask id="angular2__b" width="242" height="256" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance"><path fill="#fff" d="M0 0h242v256H0V0Z"/></mask><g mask="url(#angular2__b)"><path fill="url(#angular2__c)" d="m241 43-9 136L149 0l92 43Zm-58 176-62 36-63-36 12-31h101l12 31ZM121 68l32 80H88l33-80ZM9 179 0 43 92 0 9 179Z"/><path fill="url(#angular2__d)" d="m241 43-9 136L149 0l92 43Zm-58 176-62 36-63-36 12-31h101l12 31ZM121 68l32 80H88l33-80ZM9 179 0 43 92 0 9 179Z"/></g></g><defs><linearGradient id="angular2__c" x1="53.2" x2="245" y1="231.9" y2="140.7" gradientUnits="userSpaceOnUse"><stop stop-color="#E40035"/><stop offset=".2" stop-color="#F60A48"/><stop offset=".4" stop-color="#F20755"/><stop offset=".5" stop-color="#DC087D"/><stop offset=".7" stop-color="#9717E7"/><stop offset="1" stop-color="#6C00F5"/></linearGradient><linearGradient id="angular2__d" x1="44.5" x2="170" y1="30.7" y2="174" gradientUnits="userSpaceOnUse"><stop stop-color="#FF31D9"/><stop offset="1" stop-color="#FF5BE1" stop-opacity="0"/></linearGradient><clipPath id="angular2__a"><path fill="#fff" d="M0 0h242v256H0z"/></clipPath></defs></svg>
 							Angular
 						</span>
 						
@@ -366,7 +368,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 			
 			<div class="proyecto-card">
 				<div class="imagen-contenedor">
-					<Image src={academia} alt="Academia Criminalística" />
+					<Image src={academia} alt="Academia Criminalística" width={640} densities={[1, 2]} />
 				</div>
 				
 				<div class="contenido-card">
@@ -409,11 +411,11 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 
 			<div class="proyecto-card">
 					<div class="imagen-contenedor">
-					<Image src={iudi} alt="Instituto IUDI" />
+					<Image src={iudi} alt="Instituto IUDI" width={640} densities={[1, 2]} />
 					</div>
 				<div class="contenido-card">
 					<h3>IUDI</h3>
-					<p>Encargado en captar <strong>tráfico</strong> orgánico mediante estrategias de <strong>SEO-GEO</strong> , apoyada por un backend que <strong>	automatiza</strong> los procesos administrativos diarios.</p>					
+					<p>Web orientada a captar <strong>tráfico</strong> orgánico mediante estrategias de <strong>SEO-GEO</strong>, apoyada por un backend que <strong>automatiza</strong> los procesos administrativos diarios.</p>					
 					<div class="enlaces-proyecto">
 						<a href="https://institutoiudi.com/" target="_blank" class="btn-proyecto primario">
 							<svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  fill="currentColor" viewBox="0 0 24 24" >
@@ -451,7 +453,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 
 			<div class="proyecto-card">
 				<div class="imagen-contenedor">
-					<Image src={postg} alt="PostGradoFP" />
+					<Image src={postg} alt="PostGradoFP" width={640} densities={[1, 2]} />
 				</div>
 				
 				<div class="contenido-card">
@@ -495,7 +497,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 
 			<div class="proyecto-card">
 					<div class="imagen-contenedor">
-					<Image src={cip} alt="Centro Internacional Postgrado" />
+					<Image src={cip} alt="Centro Internacional Postgrado" width={640} densities={[1, 2]} />
 					</div>
 				<div class="contenido-card">
 					<h3>Centro Internacional Postgrado</h3>
@@ -538,7 +540,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 
 			<div class="proyecto-card">
 				<div class="imagen-contenedor">
-					<Image src={translate} alt="Traductor Carlos" />
+					<Image src={translate} alt="Traductor Carlos" width={640} densities={[1, 2]} />
 				</div>
 				
 				<div class="contenido-card">
@@ -580,7 +582,7 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 					</div>
 				</div>
 			</div>
-			
+		</div>
 	</section>
 
 	<!-- Sección de Experiencia y Estudios -->
@@ -653,10 +655,10 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 				<p>Estoy siempre abierto a nuevas oportunidades, colaboraciones o simplemente a charlar sobre tecnología. ¡No dudes en escribirme!</p>
 				
 				<div class="enlaces-directos">
-					<a href="mailto:carlosquesadamesonero@gmail.com" class="enlace-contacto">
+					<a href="mailto:carlosquesadamesonero@gmail.com" class="enlace-contacto" aria-label="Enviar un correo a Carlos">
 						<svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
 					</a>
-					<a href="https://linkedin.com/in/carlosquesadames/" target="_blank" class="enlace-contacto">
+					<a href="https://linkedin.com/in/carlosquesadames/" target="_blank" class="enlace-contacto" aria-label="LinkedIn de Carlos Quesada">
 						<svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
 					</a>
 				</div>
@@ -666,15 +668,15 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 				<input type="hidden" name="Origen" value="Formulario de Contacto Principal">
 				<div class="grupo-input-contacto">
 					<label for="nombre">Nombre</label>
-					<input type="text" id="nombre" name="nombre" placeholder="Nombre / Empresa" required />
+					<input type="text" id="nombre" name="nombre" placeholder="Nombre / Empresa" autocomplete="name" required />
 				</div>
 				<div class="grupo-input-contacto">
 					<label for="email">Correo Electrónico</label>
-					<input type="email" id="email" name="email" placeholder="ejemplo@email.com" required />
+					<input type="email" id="email" name="email" placeholder="ejemplo@email.com" autocomplete="email" required />
 				</div>
 				<div class="grupo-input-contacto">
 					<label for="mensaje">Mensaje</label>
-					<textarea id="mensaje" name="message" rows="4" placeholder="¿Puedo ayudarle?" required></textarea>
+					<textarea id="mensaje" name="message" rows="4" placeholder="¿En qué puedo ayudarte?" required></textarea>
 				</div>
 				
 				<button type="submit" class="boton-enviar-contacto">
@@ -705,11 +707,9 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 				if (parrafo) {
 					parrafo.classList.toggle('expandido');
 
-					if (parrafo.classList.contains('expandido')) {
-						this.textContent = 'Leer menos';
-					} else {
-						this.textContent = 'Leer más';
-					}
+					const expandido = parrafo.classList.contains('expandido');
+					this.textContent = expandido ? 'Leer menos' : 'Leer más...';
+					this.setAttribute('aria-expanded', String(expandido));
 				}
 			});
 		});
@@ -774,5 +774,9 @@ Las funcionalidades que más me gustaron desarrollar fueron el feed social con l
 		setTimeout(teclear, velocidad);
 	}
 
-	setTimeout(teclear, 1000);
+	if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		if (elementoTexto) elementoTexto.textContent = palabras[0];
+	} else {
+		setTimeout(teclear, 1000);
+	}
 </script>

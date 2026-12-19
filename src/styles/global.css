@@ -172,6 +172,7 @@ h1 {
 }
 
 #efecto-luz {
+    background: radial-gradient(100px circle at var(--luz-x, -200px) var(--luz-y, -200px), rgba(52, 211, 153, 0.15), transparent 80%);
     pointer-events: none;
     position: fixed;
     top: 0;
@@ -572,6 +573,8 @@ h1 {
 
 
 .contenedor-scroll {
+    min-width: 44px;
+    min-height: 44px;
     position: absolute; 
     bottom: 2.5rem; 
     left: 50%;
@@ -642,6 +645,7 @@ h1 {
     background-clip: text; 
     -webkit-text-fill-color: transparent;
     letter-spacing: -1px;
+    line-height: 1.1;
 }
 
 .grid-sobre-mi {
@@ -793,7 +797,10 @@ h1 {
 .botones-mac span:nth-child(2) { background-color: #eab308; } /* Amarillo */
 .botones-mac span:nth-child(3) { background-color: #22c55e; } /* Verde */
 
-.cabecera-terminal h3 {
+.cabecera-terminal h3,
+.cabecera-terminal h1 {
+    font-weight: 700;
+    line-height: 1.3;
     width: 100%;
     text-align: center;
     font-size: 0.9rem;
@@ -1014,7 +1021,8 @@ h1 {
     align-self:center;
     font-weight: 400;
     cursor: pointer;
-    padding: 0;
+    padding: 0.75rem 1rem;
+    min-height: 44px;
     text-decoration: underline;
     text-underline-offset: 4px; 
     transition: color 0.3s ease;
@@ -1319,4 +1327,41 @@ h1 {
 .revelar.visible {
     opacity: 1;
     transform: translateX(0);
+}
+
+/* Texto solo para lectores de pantalla */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Aviso bajo la descripción de un proyecto */
+.nota-proyecto {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+/* Respeta a quien prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    #efecto-luz {
+        display: none;
+    }
 }

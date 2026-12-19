@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+	title="Página no encontrada | Carlos Quesada"
+	description="Esta página no existe. Vuelve al portfolio de Carlos Quesada Mesonero."
+	noindex
+>
+	<main class="contenedor-central" style="padding: 2rem;">
+		<div class="tarjeta-terminal borde-verde" style="max-width: 500px; width: 100%;">
+			<div class="cabecera-terminal">
+				<div class="botones-mac"><span></span><span></span><span></span></div>
+				<h1>ERROR 404</h1>
+			</div>
+
+			<div class="cuerpo-formulario">
+				<p class="texto-instruccion">
+					Esta página no existe o ha cambiado de sitio. Puedes volver al inicio o ver directamente mis proyectos.
+				</p>
+
+				<div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+					<a href="/" class="boton-cv">Volver al inicio</a>
+					<a href="/#proyectos" class="boton-cv">Ver proyectos</a>
+				</div>
+			</div>
+		</div>
+	</main>
+</Layout>
