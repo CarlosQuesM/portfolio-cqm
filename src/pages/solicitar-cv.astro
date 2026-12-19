@@ -42,6 +42,10 @@ import Layout from '../layouts/Layout.astro';
 						<textarea id="motivo" name="motivo" rows="4" required placeholder="Hola Carlos, te contacto desde..."></textarea>
 					</div>
 					
+					<label class="casilla-privacidad">
+						<input type="checkbox" name="privacidad" value="Aceptada" required>
+						<span>He leído y acepto la <a href="/privacidad" target="_blank">política de privacidad</a>. Solo usaré tus datos para responderte.</span>
+					</label>
 					<button type="submit" class="boton-enviar">
 						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 							<line x1="22" y1="2" x2="11" y2="13"></line>
