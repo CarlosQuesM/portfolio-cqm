@@ -1,6 +1,6 @@
 # carlosqm.dev · Portfolio de Carlos Quesada
 
-Portfolio personal de **Carlos Quesada Mesonero**, desarrollador web frontend en Sevilla.
+Portfolio personal de **Carlos Quesada Mesonero**, desarrollador web fullstack en Sevilla.
 
 🌐 **Web:** [carlosqm.dev](https://carlosqm.dev)
 💼 **LinkedIn:** [carlosquesadames](https://www.linkedin.com/in/carlosquesadames/)
