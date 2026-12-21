@@ -519,6 +519,11 @@ h1 {
     z-index: 100;
 }
 
+/* En las páginas con botón «Inicio», el navbar se desplaza con la página para no taparlo */
+body:has(.boton-volver) .navbar-flotante {
+    position: absolute;
+}
+
 .nav-item {
     display: flex;
     align-items: center;
@@ -809,6 +814,12 @@ h1 {
     margin: 0;
 }
 
+.cabecera-terminal .titulo-formulario {
+    font-family: var(--fuente-textos);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: normal;
+}
 
 .tecnologia {
     display: flex;
